@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css" />
+    <title>Formulario Básico</title>
+    </head>
+    <body>
+        <header>
+            <h1>Formulario de integración de datos</h1>
+        </header>
+        <main>
+            <section>
+                <h2>Integración de datos</h2>
+                <p>Bienvenido a este formulario para conocerlo mejor</p>
+                <form action="resultados.php" method="post">
+                    <label for="dataInput">Introduce tus datos:</label><br>
+                    <p>Nombre: <input type="text" name="nombre" required/></p>
+                    <p>Edad: <input type="number" name="edad" min="10" max="100" required/></p>
+                    <p>Ciudad: <select name="ciudad">
+                        <option value="Madrid">Madrid</option>
+                        <option value="Barcelona">Barcelona</option>
+                        <option value="Murcia">Murcia</option>
+                        <option value="Valencia">Valencia</option>
+                        <option value="Sevilla">Sevilla</option>
+                    </select></p>
+                    <input type="submit" value="Enviar">
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>© 2026 Juanmi64. Todos los derechos reservados.</p>
+        </footer>
+    </body>
+</html>
