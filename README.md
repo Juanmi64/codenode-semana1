@@ -18,4 +18,4 @@ Este proyecto incluye ejercicios prácticos sobre:
 
 ---
 
-*Proyecto realizado como parte del programa DAM*
+*Proyecto realizado como parte del programa de prácticas de DAM de Code Node*
